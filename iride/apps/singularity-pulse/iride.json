@@ -1,0 +1,188 @@
+{
+ "format": 1,
+ "canvas": [
+  128,
+  128
+ ],
+ "box": [
+  10,
+  22,
+  118,
+  108
+ ],
+ "stack": [
+  {
+   "shadow": {
+    "dx": 0,
+    "dy": 2.8,
+    "blur": 3.2,
+    "color": "#0b1a3a",
+    "opacity": 0.42,
+    "region": [
+     -12,
+     -12,
+     152,
+     152
+    ]
+   },
+   "stack": [
+    {
+     "layer": "layers/000.svg",
+     "piece": "surface"
+    },
+    {
+     "layer": "layers/001.svg",
+     "piece": "surface"
+    }
+   ]
+  },
+  {
+   "clip": "M26 22H102A16 16 0 0 1 118 38V92A16 16 0 0 1 102 108H26A16 16 0 0 1 10 92V38A16 16 0 0 1 26 22Z",
+   "stack": [
+    {
+     "rim": "M26 22H102A16 16 0 0 1 118 38V92A16 16 0 0 1 102 108H26A16 16 0 0 1 10 92V38A16 16 0 0 1 26 22Z",
+     "light": [
+      10,
+      22,
+      118,
+      108
+     ],
+     "piece": "surface"
+    }
+   ]
+  },
+  {
+   "layer": "layers/002.svg",
+   "piece": "trail"
+  },
+  {
+   "layer": "layers/003.svg",
+   "piece": "trail"
+  },
+  {
+   "shadow": {
+    "dx": 0,
+    "dy": 2.8,
+    "blur": 3.2,
+    "color": "#0b1a3a",
+    "opacity": 0.42,
+    "region": [
+     -12,
+     -12,
+     152,
+     152
+    ]
+   },
+   "stack": [
+    {
+     "layer": "layers/004.svg",
+     "piece": "finger"
+    },
+    {
+     "layer": "layers/005.svg",
+     "piece": "finger"
+    }
+   ]
+  }
+ ],
+ "motion": [
+  {
+   "piece": "surface",
+   "origin": [
+    64.0,
+    65.0
+   ],
+   "tracks": [
+    {
+     "kind": "opacity",
+     "from": [
+      1
+     ],
+     "at": 0,
+     "duration": 60,
+     "ease": "linear"
+    }
+   ]
+  },
+  {
+   "piece": "trail",
+   "origin": [
+    59.0,
+    68.0
+   ],
+   "tracks": [
+    {
+     "kind": "reveal",
+     "from": [
+      22,
+      30,
+      24,
+      100
+     ],
+     "at": 60,
+     "duration": 932,
+     "ease": "linear"
+    }
+   ]
+  },
+  {
+   "piece": "finger",
+   "origin": [
+    88.0,
+    54.0
+   ],
+   "tracks": [
+    {
+     "kind": "translate",
+     "from": [
+      -16,
+      28
+     ],
+     "at": 60,
+     "duration": 143,
+     "ease": "linear"
+    },
+    {
+     "kind": "translate",
+     "from": [
+      -14,
+      -12
+     ],
+     "at": 203,
+     "duration": 126,
+     "ease": "linear"
+    },
+    {
+     "kind": "translate",
+     "from": [
+      -13,
+      -14
+     ],
+     "at": 329,
+     "duration": 117,
+     "ease": "linear"
+    },
+    {
+     "kind": "translate",
+     "from": [
+      -15,
+      26
+     ],
+     "at": 446,
+     "duration": 134,
+     "ease": "linear"
+    },
+    {
+     "kind": "scale",
+     "from": [
+      1.3,
+      1.3
+     ],
+     "at": 580,
+     "duration": 300,
+     "ease": "spring"
+    }
+   ]
+  }
+ ]
+}
