@@ -41,3 +41,11 @@ if iride.found()
     meson.current_source_dir() / 'iride',
     get_option('datadir') / 'icons' / 'Singularity')
 endif
+
+renderer = find_program('sit-render-theme-icons', required: get_option('prerender'))
+if renderer.found()
+  meson.add_install_script(python, meson.current_source_dir() / 'tools' / 'prerender-icons.py',
+    renderer,
+    get_option('datadir') / 'icons',
+    'Singularity')
+endif

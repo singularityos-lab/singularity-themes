@@ -2,3 +2,7 @@ option('iride',
   type: 'feature',
   value: 'disabled',
   description: 'Compile the Iride icons next to their SVG')
+option('prerender',
+  type: 'feature',
+  value: 'auto',
+  description: 'Render the color icons to PNG at fixed sizes for toolkits without a vector cache')
