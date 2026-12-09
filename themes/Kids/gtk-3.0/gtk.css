@@ -19,7 +19,7 @@
 
 /* ── Reset ──────────────────────────────────────────────────── */
 * {
-    -gtk-icon-shadow: none;
+    -sit-icon-shadow: none;
     outline-color: alpha(@theme_selected_bg_color, 0.5);
     outline-offset: -3px;
     outline-style: solid;
