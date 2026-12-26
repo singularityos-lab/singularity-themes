@@ -10,6 +10,10 @@ install_subdir('themes/Kids',
   install_dir: get_option('datadir') / 'themes',
   strip_directory: false)
 
+install_subdir('color/singularity',
+  install_dir: get_option('datadir') / 'color' / 'icc',
+  strip_directory: false)
+
 if meson.version().version_compare('>= 1.3.0')
   install_subdir('Singularity',
     install_dir: get_option('datadir') / 'icons',

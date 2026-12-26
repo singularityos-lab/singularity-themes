@@ -11,6 +11,7 @@ GTK and icon themes for the Singularity Desktop Environment.
 - `Singularity` - the icon theme (installed to `share/icons/`, inherits Adwaita)
 - `Singularity-<accent>` - hidden per-accent variants with the folder icons in each accent colour, generated at install time by `tools/accent-icons.py`
 - `themes/SingularityExample` - a reference theme for authors, not installed
+- `color/singularity` - the ISO Coated v2 300% print profile by basICColor GmbH, for the apps that show or export CMYK
 
 ## Build & Install
 
@@ -22,6 +23,8 @@ meson install -C build
 ## License
 
 GPL-3.0-only - see [LICENSE](LICENSE).
+
+The print profile is under the zlib license - see [color/singularity/LICENSE](color/singularity/LICENSE).
 
 ## Use of Generative AI
 
